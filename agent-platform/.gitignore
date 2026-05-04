@@ -1,0 +1,23 @@
+# environment variables — never commit this
+.env
+
+# python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# data — contains your personal chat history
+data/history/
+data/agents.json
+
+# node modules if any get installed
+node_modules/
+
+# streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+# Core framework
+langchain>=0.2.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# Mistral (official SDK)
+mistralai>=1.0.0
+
+# Pydantic
+pydantic>=2.0.0
+
+# MCP
+mcp>=1.0.0
+langchain-mcp-adapters>=0.1.0
+
+# Memory + persistence
+sqlalchemy>=2.0.0
+
+# UI
+streamlit>=1.40.0
+
+# Utilities
+python-dotenv>=1.0.0
